@@ -1,0 +1,104 @@
+/* Dashboard */
+
+.card-dashboard {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10px;
+    -fx-padding: 16px;
+}
+
+.card-titulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.card-valor {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d9488;
+}
+
+.card-receita {
+    -fx-background-color: #142b36;
+    -fx-background-radius: 10px;
+    -fx-padding: 18px;
+}
+
+.receita-titulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #b8ced5;
+}
+
+.receita-valor {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5eead4;
+}
+
+.titulo-secao {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142b36;
+}
+
+/* Grafico */
+
+.chart {
+    -fx-padding: 5px;
+}
+
+.chart-plot-background {
+    -fx-background-color: white;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #e2e8f0;
+}
+
+.chart-bar {
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+.axis {
+    -fx-tick-label-fill: #64748b;
+    -fx-tick-label-font-size: 10px;
+}
+
+/* Agenda */
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.list-cell {
+    -fx-background-color: white;
+    -fx-padding: 5px;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #ccfbf1;
+}
+
+.agenda-item {
+    -fx-padding: 8px;
+}
+
+.agenda-titulo {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142b36;
+}
+
+.agenda-status {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d9488;
+}

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.edu.ifrs.petmanager.controller.PetController"
+      spacing="15">
+
+    <padding>
+        <Insets top="25" right="25"
+                bottom="25" left="25"/>
+    </padding>
+
+    <Label text="Cadastro de animais"
+           styleClass="titulo-pagina"/>
+
+    <Label text="Gerencie os animais e seus proprietários."
+           styleClass="descricao"/>
+
+    <VBox spacing="12" styleClass="painel">
+
+        <GridPane hgap="15" vgap="8">
+
+            <columnConstraints>
+                <ColumnConstraints percentWidth="50"/>
+                <ColumnConstraints percentWidth="50"/>
+            </columnConstraints>
+
+            <Label text="Nome do animal"
+                   GridPane.columnIndex="0"
+                   GridPane.rowIndex="0"/>
+
+            <TextField fx:id="txtNome"
+                       promptText="Nome do animal"
+                       GridPane.columnIndex="0"
+                       GridPane.rowIndex="1"/>
+
+            <Label text="Espécie"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+            <ComboBox fx:id="comboEspecie"
+                      promptText="Selecione a espécie"
+                      maxWidth="Infinity"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="1"/>
+
+            <Label text="Raça"
+                   GridPane.columnIndex="0"
+                   GridPane.rowIndex="2"/>
+
+            <TextField fx:id="txtRaca"
+                       promptText="Raça do animal"
+                       GridPane.columnIndex="0"
+                       GridPane.rowIndex="3"/>
+
+            <Label text="Proprietário"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+
+            <ComboBox fx:id="comboCliente"
+                      promptText="Selecione o proprietário"
+                      maxWidth="Infinity"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="3"/>
+
+        </GridPane>
+
+        <HBox spacing="10">
+
+            <Button fx:id="btnSalvar"
+                    text="Salvar"
+                    onAction="#salvar"
+                    styleClass="botao-salvar"/>
+
+            <Button fx:id="btnAtualizar"
+                    text="Atualizar"
+                    onAction="#atualizar"
+                    styleClass="botao-atualizar"/>
+
+            <Button fx:id="btnExcluir"
+                    text="Excluir"
+                    onAction="#excluir"
+                    styleClass="botao-excluir"/>
+
+            <Button text="Limpar"
+                    onAction="#limpar"
+                    styleClass="botao-secundario"/>
+
+        </HBox>
+
+    </VBox>
+
+    <TextField fx:id="txtPesquisa"
+               promptText="Pesquisar animal, espécie, raça ou proprietário..."/>
+
+    <TableView fx:id="tabelaPets"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         text="ID"
+                         prefWidth="55"/>
+
+            <TableColumn fx:id="colNome"
+                         text="Nome"
+                         prefWidth="150"/>
+
+            <TableColumn fx:id="colEspecie"
+                         text="Espécie"
+                         prefWidth="130"/>
+
+            <TableColumn fx:id="colRaca"
+                         text="Raça"
+                         prefWidth="170"/>
+
+            <TableColumn fx:id="colCliente"
+                         text="Proprietário"
+                         prefWidth="220"/>
+
+        </columns>
+
+        <placeholder>
+            <Label text="Nenhum animal encontrado."/>
+        </placeholder>
+
+    </TableView>
+
+    <Label fx:id="lblQuantidade"
+           styleClass="descricao"/>
+
+</VBox>

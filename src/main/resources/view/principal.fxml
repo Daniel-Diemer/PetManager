@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Region?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="br.edu.ifrs.petmanager.controller.PrincipalController"
+            prefWidth="1100"
+            prefHeight="700"
+            stylesheets="@../css/estilo.css">
+
+    <left>
+        <VBox prefWidth="230"
+              spacing="12"
+              styleClass="menu-lateral">
+
+            <padding>
+                <Insets top="30" right="15"
+                        bottom="20" left="15"/>
+            </padding>
+
+            <Label text="PetManager"
+                   styleClass="logo"/>
+
+            <Label text="GESTÃO PET SHOP"
+                   styleClass="subtitulo-menu"/>
+
+            <Region prefHeight="25"/>
+
+            <Label text="MENU PRINCIPAL"
+                   styleClass="titulo-menu"/>
+
+            <Button text="Visão geral"
+                    onAction="#abrirDashboard"
+                    maxWidth="Infinity"
+                    styleClass="botao-menu"/>
+
+            <Button text="Clientes"
+                    onAction="#abrirClientes"
+                    maxWidth="Infinity"
+                    styleClass="botao-menu"/>
+
+            <Button text="Animais"
+                    onAction="#abrirPets"
+                    maxWidth="Infinity"
+                    styleClass="botao-menu"/>
+
+            <Button text="Serviços"
+                    onAction="#abrirServicos"
+                    maxWidth="Infinity"
+                    styleClass="botao-menu"/>
+
+            <Button text="Agendamentos"
+                    onAction="#abrirAgendamentos"
+                    maxWidth="Infinity"
+                    styleClass="botao-menu"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Label text="PetManager | Versão 1.0"
+                   styleClass="subtitulo-menu"/>
+
+        </VBox>
+    </left>
+
+    <center>
+        <BorderPane styleClass="area-principal">
+
+            <top>
+                <HBox alignment="CENTER_LEFT"
+                      styleClass="cabecalho">
+
+                    <Label fx:id="lblTitulo"
+                           text="Visão geral"
+                           styleClass="titulo-cabecalho"/>
+
+                </HBox>
+            </top>
+
+            <center>
+                <StackPane fx:id="areaConteudo"/>
+            </center>
+
+        </BorderPane>
+    </center>
+
+</BorderPane>
