@@ -1,11 +1,350 @@
-/* Dashboard */
+/* =========================================
+   PETMANAGER - ESTILO GLOBAL
+   ========================================= */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #f1f5f9;
+}
+
+
+/* =========================================
+   MENU LATERAL
+   ========================================= */
+
+.menu-lateral {
+    -fx-background-color: #142b36;
+    -fx-padding: 30px 15px 20px 15px;
+}
+
+.logo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5eead4;
+}
+
+.subtitulo-menu {
+    -fx-font-size: 11px;
+    -fx-text-fill: #9cb5bf;
+}
+
+.titulo-menu {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #78919b;
+}
+
+
+/* =========================================
+   BOTOES DO MENU
+   ========================================= */
+
+.botao-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c8d6dc;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14px 16px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.botao-menu:hover {
+    -fx-background-color: #23675f;
+    -fx-text-fill: white;
+}
+
+.botao-menu:focused {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+}
+
+.botao-menu:pressed {
+    -fx-background-color: #0f766e;
+}
+
+
+/* =========================================
+   AREA PRINCIPAL
+   ========================================= */
+
+.area-principal {
+    -fx-background-color: #f1f5f9;
+}
+
+.cabecalho {
+    -fx-background-color: white;
+    -fx-padding: 20px 30px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.titulo-cabecalho {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.titulo-pagina {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142b36;
+}
+
+.descricao {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.titulo-secao {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142b36;
+}
+
+
+/* =========================================
+   PAINEIS DE CADASTRO
+   ========================================= */
+
+.painel {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10px;
+    -fx-padding: 18px;
+}
+
+
+/* =========================================
+   CAMPOS DE ENTRADA
+   ========================================= */
+
+.text-field,
+.text-area,
+.combo-box,
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-font-size: 13px;
+}
+
+.text-field {
+    -fx-padding: 10px 12px;
+    -fx-text-fill: #334155;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.text-area {
+    -fx-text-fill: #334155;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+    -fx-background-radius: 6px;
+}
+
+.text-field:focused,
+.text-area:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #0d9488;
+}
+
+.combo-box {
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #334155;
+    -fx-padding: 8px;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #64748b;
+}
+
+.date-picker .text-field {
+    -fx-border-width: 0;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 0 6px 6px 0;
+    -fx-cursor: hand;
+}
+
+
+/* =========================================
+   BOTOES DE OPERACAO
+   ========================================= */
+
+.botao-salvar,
+.botao-atualizar,
+.botao-excluir,
+.botao-secundario {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 11px 22px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+
+/* Salvar */
+
+.botao-salvar {
+    -fx-background-color: #0d9488;
+}
+
+.botao-salvar:hover {
+    -fx-background-color: #0f766e;
+}
+
+.botao-salvar:pressed {
+    -fx-background-color: #115e59;
+}
+
+
+/* Atualizar */
+
+.botao-atualizar {
+    -fx-background-color: #2563eb;
+}
+
+.botao-atualizar:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.botao-atualizar:pressed {
+    -fx-background-color: #1e40af;
+}
+
+
+/* Excluir */
+
+.botao-excluir {
+    -fx-background-color: #dc2626;
+}
+
+.botao-excluir:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.botao-excluir:pressed {
+    -fx-background-color: #991b1b;
+}
+
+
+/* Limpar e atualizar dashboard */
+
+.botao-secundario {
+    -fx-background-color: #64748b;
+}
+
+.botao-secundario:hover {
+    -fx-background-color: #475569;
+}
+
+
+/* Botoes desabilitados */
+
+.botao-salvar:disabled,
+.botao-atualizar:disabled,
+.botao-excluir:disabled,
+.botao-secundario:disabled {
+    -fx-opacity: 0.45;
+}
+
+
+/* =========================================
+   TABELAS
+   ========================================= */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.table-view .filler {
+    -fx-background-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 42px;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #f0fdfa;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #ccfbf1;
+}
+
+.table-cell {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #134e4a;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #64748b;
+}
+
+
+/* =========================================
+   DASHBOARD
+   ========================================= */
 
 .card-dashboard {
     -fx-background-color: white;
     -fx-background-radius: 10px;
     -fx-border-color: #e2e8f0;
     -fx-border-radius: 10px;
-    -fx-padding: 16px;
+    -fx-padding: 18px;
 }
 
 .card-titulo {
@@ -14,7 +353,7 @@
 }
 
 .card-valor {
-    -fx-font-size: 30px;
+    -fx-font-size: 32px;
     -fx-font-weight: bold;
     -fx-text-fill: #0d9488;
 }
@@ -22,7 +361,7 @@
 .card-receita {
     -fx-background-color: #142b36;
     -fx-background-radius: 10px;
-    -fx-padding: 18px;
+    -fx-padding: 20px;
 }
 
 .receita-titulo {
@@ -31,18 +370,15 @@
 }
 
 .receita-valor {
-    -fx-font-size: 30px;
+    -fx-font-size: 32px;
     -fx-font-weight: bold;
     -fx-text-fill: #5eead4;
 }
 
-.titulo-secao {
-    -fx-font-size: 16px;
-    -fx-font-weight: bold;
-    -fx-text-fill: #142b36;
-}
 
-/* Grafico */
+/* =========================================
+   GRAFICOS
+   ========================================= */
 
 .chart {
     -fx-padding: 5px;
@@ -58,6 +394,7 @@
 
 .chart-horizontal-grid-lines {
     -fx-stroke: #e2e8f0;
+    -fx-stroke-dash-array: 4 4;
 }
 
 .chart-bar {
@@ -66,16 +403,23 @@
 
 .axis {
     -fx-tick-label-fill: #64748b;
-    -fx-tick-label-font-size: 10px;
+    -fx-tick-label-font-size: 11px;
 }
 
-/* Agenda */
+.axis-label {
+    -fx-text-fill: #64748b;
+}
+
+
+/* =========================================
+   LISTA DE AGENDAMENTOS
+   ========================================= */
 
 .list-view {
     -fx-background-color: white;
     -fx-border-color: #e2e8f0;
-    -fx-border-radius: 5px;
-    -fx-background-radius: 5px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
 }
 
 .list-cell {
@@ -83,12 +427,16 @@
     -fx-padding: 5px;
 }
 
+.list-cell:filled:hover {
+    -fx-background-color: #f0fdfa;
+}
+
 .list-cell:filled:selected {
     -fx-background-color: #ccfbf1;
 }
 
 .agenda-item {
-    -fx-padding: 8px;
+    -fx-padding: 10px;
 }
 
 .agenda-titulo {
@@ -101,4 +449,54 @@
     -fx-font-size: 11px;
     -fx-font-weight: bold;
     -fx-text-fill: #0d9488;
+}
+
+
+/* =========================================
+   BARRAS DE ROLAGEM
+   ========================================= */
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cbd5e1;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+
+
+/* =========================================
+   JANELAS DE ALERTA
+   ========================================= */
+
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-padding: 15px;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #f1f5f9;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 18px;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #0f766e;
 }
