@@ -8,6 +8,7 @@ Instituto Federal do Rio Grande do Sul (IFRS) - Campus Ibirubá.
 ## Integrantes
 
 - Daniel Diemer Alves
+- Julia Daiane Zilio
 
 ## 1. Problema
 
@@ -241,26 +242,37 @@ em outras instalações.
 
 ## 10. Diagrama de classes
 
-O diagrama de classes será disponibilizado no diretório docs.
+O diagrama representa as entidades do sistema, seus atributos, métodos e relacionamentos.
+
+![Diagrama de classes UML](docs/diagrama-classes.png)
 
 ## 11. Interfaces do sistema
 
-As capturas de tela serão disponibilizadas no diretório docs.
-
 ### Dashboard
+
+![Dashboard](docs/painel.jpg)
 
 ### Cadastro de clientes
 
+![Clientes](docs/cadastro_cliente.jpg)
+
 ### Cadastro de animais
+
+![Animais](docs/cadastro_animal.jpg)
 
 ### Cadastro de serviços
 
+![Serviços](docs/cadastro_servico.jpg)
+
 ### Gerenciamento de agendamentos
+
+![Agendamentos](docs/controle_atendimentos.jpg)
 
 ## 12. Vídeo de apresentação
 
-O link do vídeo demonstrativo será disponibilizado
-após a gravação da apresentação.
+O vídeo apresenta as principais funcionalidades do sistema, a navegação entre as telas, as operações de cadastro, a persistência dos dados, os relacionamentos e a arquitetura do código.
+
+[Assistir ao vídeo de apresentação](https://youtu.be/mMg5TroLB0E)
 
 ## 13. Informações acadêmicas
 
